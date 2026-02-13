@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mukul</title>
+    <link rel="shortcut icon" href="./Images/portfolio.png" type="image/x-icon" />
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./CSS/style.css" />
+    <link rel="stylesheet" href="./CSS/media.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Calligraffitti&family=Roboto:wght@300;500&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@48,400,0,0" />
+  </head>
+  <body>
+    <!-- Nav Bar -->
+    <div class="nav" style="opacity: 1" data-aos="fade-up">
+      <div class="name">MK</div>
+      <div class="options">
+        <a href="#home" class="navlist nav-home">HOME</a>
+        <a href="#about" class="navlist nav-about">ABOUT</a>
+        <a href="#projects" class="navlist nav-project">PROJECTS</a>
+        <a href="#education" class="navlist nav-edu">EDUCATION</a>
+        <a href="#contact" class="navlist nav-contact">CONTACT</a>
+      </div>
+      <div class="links">
+        <a href="https://www.linkedin.com/in/mk1016o/" target="_blank"
+          ><i class="fa-brands fa-linkedin"></i
+        ></a>
+        <a href="https://github.com/MK1016o" target="_blank"
+          ><i class="fa-brands fa-github"></i
+        ></a>
+        <a href="mailto:mukulsahu966@gmail.com"
+          ><i class="fa-solid fa-envelope"></i
+        ></a>
+      </div>
+      <div class="hamburger">
+        <span class="line1"></span>
+        <span class="line2"></span>
+        <span class="line3"></span>
+      </div>
+    </div>
+
+    <!-- Home -->
+    <div class="home" id="home">
+      <div class="profile" data-aos="fade-right">
+        <p class="greet">Hi</p>
+        <p class="intro">
+          <span>I'm a</span><br> <b>Full Stack <br> Developer.</b>
+        </p>
+        <button><a href="#about" class="nav-about btn-about">ABOUT ME</a></button>
+      </div>
+      <div class="profile-img" data-aos="fade-left">
+        <img src="./Images/me.jpg" alt="Profile Image" />
+      </div>
+    </div>
+
+    <!-- About -->
+    <div class="about" id="about">
+      <h3>ABOUT ME</h3>
+      <div class="container">
+        <div class="left-about" data-aos="fade-up">
+          <h4>INFORMATION ABOUT ME</h4>
+          <div class="info">
+            <p>
+              I'm Mukul, a passionate BCA student fueled by curiosity and a deep
+              love for technology. Exploring the realm of computer science has
+              been a thrilling adventure, and here's a glimpse into my journey:
+            </p>
+            <ul>
+              <li>
+                <span>Tech Enthusiast:</span> Currently, I'm immersed in the
+                world of MERN stack (MongoDB, Express.js, React, Node.js), where
+                I'm honing my skills as a full-stack developer.
+              </li>
+              <li>
+                <span>Algorithm Explorer:</span> My fascination with the
+                elegance of algorithms has led me to dive headfirst into
+                mastering Data Structures and Algorithms (DSA).
+              </li>
+              <li>
+                <span>Creative Problem Solver:</span> Armed with a keyboard and
+                an inventive mindset, I'm on a mission to create innovative
+                solutions that bridge technology and real-world challenges.
+              </li>
+              <li>
+                <span>Future Vision:</span> Looking ahead, I aspire to leverage
+                my skills and passion to craft software applications that make a
+                positive impact on society, enhancing user experiences and
+                driving innovation.
+              </li>
+            </ul>
+          </div>
+          <button><a href="https://drive.google.com/file/d/1EBrMCEKWDQc78TYi2Ftdno7pqVedH6aw/view?usp=drive_link">Download CV</a></button>
+        </div>
+        <div class="right-about" data-aos="fade-down">
+          <div class="right1">
+            <div class="about-item">
+              <p class="large-text">15+</p>
+              <p class="small-text">PROJECTS COMPLETED</p>
+            </div>
+            <div class="about-item">
+              <p class="large-text">1+</p>
+              <p class="small-text">EXPERIENCE</p>
+            </div>
+          </div>
+          <div class="right2">
+            <div class="about-item">
+              <p class="large-text">5+</p>
+              <p class="small-text">CERTIFICATION</p>
+            </div>
+            <div class="about-item">
+              <p class="large-text">1+</p>
+              <p class="small-text">ONGOING PROJECTS</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Portfolio -->
+    <div class="projects" id="projects">
+      <h3>PORTFOLIO</h3>
+      <div class="project">
+        <div class="project-even" data-aos="fade-down-right">
+          <div class="right-part" data-aos="zoom-in">
+            <img src="./Images/wanderlust.PNG" alt="WanderLust">
+          </div> 
+          <div class="left-part">
+            <h4>Project 1</h4>
+            <h5>WanderLust</h5>
+            <p>
+              Wanderlust, an Airbnb-inspired web application, facilitates seamless accommodation exploration and property listing. It boasts robust user authentication with Passport.js, allowing hosts to effortlessly manage accommodation listings. Cloudinary integration streamlines image uploads for hosts, while Mapbox SDK enhances user navigation by displaying accommodation locations on an interactive map.
+            </p>
+            <ul>
+              <li>Technology Used: <p>Node.js, Express, MongoDB Atlas, Passport.js, Cloudinary, Mapbox SDK.</p></li>
+              <li><a href="https://github.com/MK1016o/WanderLust/">GitHub</a><a href="https://wanderlust-a5fz.onrender.com/listings">Live Preview</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="project-odd" data-aos="fade-down-left">
+          <div class="left-part">
+            <h4>Project 2</h4>
+            <h5>WEB RTC</h5>
+            <p>
+              Experience seamless real-time communication with our WebRTC-powered platform. Enjoy high-quality video streaming, instant messaging, screen sharing, and more. Whether it's remote collaboration, virtual events, or customer support, our solution, integrated with Agora for reliability, brings people together effortlessly. With robust security measures and a customizable interface, connect and collaborate without boundaries.
+            </p>
+            <ul>
+              <li>Technology Used: <p>TailwindCSS, AgoraSDK</p></li>
+              <li><a href="https://github.com/MK1016o/WebRTC">GitHub</a><a href="https://web-rtc-mk.netlify.app/">Live Preview</a></li>
+            </ul>
+          </div>
+          <div class="right-part" data-aos="zoom-in">
+            <img src="./Images/web-rtc.PNG" alt="WebRTC">
+          </div> 
+        </div>
+        <div class="project-even" data-aos="fade-down-right">
+          <div class="right-part" data-aos="zoom-in">
+            <img src="./Images/Ezwears.png" alt="ezwears">
+          </div> 
+          <div class="left-part">
+            <h4>Project 3</h4>
+            <h5>Ezwears</h5>
+            <p>
+              Ezwears, clothing e-commerce website clone, offers several appealing features for users. It boasts an intuitive and visually pleasing interface built with React and React Router, enabling smooth navigation between different clothing categories and pages. Tailwind CSS provides a responsive and customizable design, ensuring an optimal user experience on various devices.
+            </p>
+            <ul>
+              <li>Technology Used: <p>React, React Router, Tailwind CSS</p></li>
+              <li><a href="https://github.com/MK1016o/ezwears">GitHub</a><a href="https://ezwears.netlify.app/">Live Preview</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="project-odd" data-aos="fade-down-left">
+          <div class="left-part">
+            <h4>Project 4</h4>
+            <h5>BadhaaiKart Events</h5>
+            <p>
+              BadhaaiKart Events is a platform for seamless event planning, offering personalized services for weddings and corporate gatherings. It includes venue, decor, catering, and entertainment options. Expert coordinators ensure a stress-free experience, making your vision a reality.
+            </p>
+            <ul>
+              <li>Technology Used: <p>BootStrap, JQuery</p></li>
+              <li>Collab with: <p>Aaryan Upadhyay</p></li>
+              <li><a href="https://github.com/MK1016o/BadhaaiKart-Events">GitHub</a><a href="https://badhaaikartevents.netlify.app/">Live Preview</a></li>
+            </ul>
+          </div>
+          <div class="right-part" data-aos="zoom-in">
+            <img src="./Images/badhaaikart-event.PNG" alt="badhaaikart-event">
+          </div> 
+        </div>        
+      </div>
+    </div>
+
+    <!-- Education -->
+    <div class="education" id="education">
+      <h3>MY EDUCATION</h3>
+      <div class="edu-container">
+        <div class="edu-box"  data-aos="fade-right">
+          <div class="edu-1 edu">
+            <p class="year">2021 - 2024</p>
+            <p class="college-name">Gurugram University</p>
+            <p class="desg">Persuing Bachelor of Computer Application</p>
+            <p class="percen">Grade :- A</p>
+          </div>
+          <div class="edu-2 edu">
+            <p class="year">2018 - 2019</p>
+            <p class="college-name">Shanti Niketan Public School</p>
+            <p class="desg">Passed SSC At Shanti Niketan Public School</p>
+            <p class="percen">Percentage :- 84%</p>
+          </div>
+        </div>
+        <div class="edu-box" data-aos="fade-left">
+          <div class="edu-3 edu">
+            <p class="year">2020 - 2021</p>
+            <p class="college-name">Royal Public Senior Secondary School</p>
+            <p class="desg">
+              Passed HSC At Royal Public Senior Secondary School
+            </p>
+            <p class="percen">Percentage :- 96%</p>
+          </div>
+          <div class="edu-4 edu">
+            <p class="year">2011 - 2018</p>
+            <p class="college-name">Vidya Niketan Public School</p>
+            <p class="desg">Passed My Schooling Days</p>
+            <p class="percen">Passed With Good Grades</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div class="contacts" id="contact">
+        <h3>CONTACT ME</h3>
+        <div class="container">
+          <div class="left-part" data-aos="zoom-in-right">
+              <h4>CONTACT ME HERE</h4>
+              <h5>Reach Out and Say Hello 👋</h5>
+              <ul>
+                <li>Email : <a href="mailto:mukulsahu966@gmail.com">mukulsahu966@gmail.com</a></li>
+                <li>Mobile Number : <a href="tel:+917982712512">7982712512</a></li>
+                <li>Languages : <span>English, Hindi</span></li>
+              </ul>
+              <div class="contact-link">
+                <a href="https://www.linkedin.com/in/mukul1016o/" target="_blank"
+                  ><i class="fa-brands fa-linkedin"></i
+                ></a>
+                <a href="https://github.com/MK1016o" target="_blank"
+                  ><i class="fa-brands fa-github"></i
+                ></a>
+                <a href="mailto:mukulsahu966@gmail.com"
+                  ><i class="fa-solid fa-envelope"></i
+                ></a>
+              </div>
+          </div>
+          <div class="right-part" data-aos="zoom-in-left">
+            <form action="https://api.web3forms.com/submit" method="POST">
+              <input type="hidden" name="access_key" value="418b7c43-eebf-408e-b785-7e3d1b77cf4e">
+              <input type="text" name="name" placeholder="Name">
+              <input type="text" name="email" placeholder="Email">
+              <textarea id="message" cols="30" name="message" rows="10" placeholder="Message"></textarea>
+              <div class="form-button">
+                <button type="submit">Send</button>
+                <button type="reset">Reset</button>
+              </div>
+            </form>
+          </div>
+        </div>
+    </div>
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+      AOS.init();
+    </script>
+    <script src="./app.js"></script>
+  </body>
+</html>
